@@ -1,0 +1,19 @@
+MULTISERVICIOS NOVA S.V. · SITIO WEB
+
+Abrir: index.html (necesita internet para las fuentes Unbounded y Manrope).
+
+DATOS DE CONTACTO (un solo lugar para cambiarlos)
+- brand-config.js: número de WhatsApp, teléfono y correo que usa el formulario.
+- Los enlaces de WhatsApp/llamada del HTML usan +505 5782-3886 (50557823886).
+
+FORMULARIO
+No hay servidor: al enviar, abre WhatsApp (o el correo) con el mensaje ya redactado y la persona
+debe pulsar "Enviar" allí. La web nunca muestra "enviado" por su cuenta.
+
+SEO (al publicar la web con su dominio)
+- Añadir en index.html: <link rel="canonical" href="https://TU-DOMINIO/"> y <meta property="og:url" ...>.
+- Subir un sitemap.xml con esa dirección y registrarla en Google Search Console / Google Business Profile.
+
+IMÁGENES
+- Carpeta img/ (WebP optimizado). Para cambiar una foto, reemplaza el archivo con el mismo nombre.
+- Fontanería y "tanques y bombas" usan dos recortes de la misma foto: conviene añadir una foto propia de fontanería.
